@@ -1,0 +1,31 @@
+#include <stdio.h>
+
+   struct personne{
+     char nom[10],prenom[12];
+     int age;
+   }  ;
+
+    int main (){
+
+        struct personne p;
+        int n ,i ,somme=0;
+
+          printf("veuillez saisir le nombre de personne :");
+          scanf("%d",&n);
+
+         for(i=0;i<n;i++){
+            printf("le nom :");
+            scanf("%s",&p.nom);
+
+            printf("le prenom :");
+            scanf("%s",&p.prenom);
+
+            printf("l'age :");
+            scanf("%d",&p.age);
+
+        somme=somme+p.age;
+     }
+   printf("la moyenne des age est :%d",somme/n);
+
+    return 0;
+    }
